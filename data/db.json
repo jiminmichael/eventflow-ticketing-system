@@ -1,9 +1,9 @@
 {
   "event": {
     "id": "evt-hideout-pool-2026",
-    "title": "The Hideout \u2014 Pool Edition",
+    "title": "The Hideout — Pool Edition",
     "subtitle": "The hilltop sunset pool party",
-    "theme": "Pool \u00b7 Music \u00b7 Fun games \u00b7 Networking \u00b7 Sunset",
+    "theme": "Pool · Music · Fun games · Networking · Sunset",
     "description": "An afternoon by the pool. Music in the air. A sunset worth staying for. Join The Vybecheck with Bama for The Hideout, Pool Edition.",
     "date": "November 28, 2026",
     "startTime": "2 PM",
@@ -23,7 +23,7 @@
     },
     "schedule": [
       {
-        "time": "2 PM \u2013 Late",
+        "time": "2 PM – Late",
         "title": "Pool, music & good company",
         "description": "Pool, music, fun games, networking and sunset. The detailed programme will be announced by the organizers."
       }
@@ -43,7 +43,7 @@
       },
       {
         "question": "What is the PVC ticket?",
-        "answer": "The poster lists \u201cWith your PVC\u201d at \u20a615,000. Contact the organizers to confirm eligibility and what to bring before booking."
+        "answer": "The poster lists “With your PVC” at ₦15,000. Contact the organizers to confirm eligibility and what to bring before booking."
       },
       {
         "question": "Who can I contact for sponsorship?",
@@ -77,7 +77,7 @@
       "id": "hideout-access",
       "name": "Access",
       "code": "ACCESS",
-      "description": "Individual entry to The Hideout \u2014 Pool Edition.",
+      "description": "Individual entry to The Hideout — Pool Edition.",
       "price": 25000,
       "availableQuantity": 0,
       "soldQuantity": 1,
@@ -109,7 +109,7 @@
     },
     {
       "id": "hideout-vip",
-      "name": "VIP \u00b7 Table of 2",
+      "name": "VIP · Table of 2",
       "code": "VIP",
       "description": "Includes two individual guest passes.",
       "price": 100000,
@@ -272,7 +272,7 @@
         {
           "timestamp": "2026-10-12T10:15:30.000Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initiated for 2 VIP Party passes totaling \u20a670,000."
+          "details": "Order initiated for 2 VIP Party passes totaling ₦70,000."
         },
         {
           "timestamp": "2026-10-12T10:17:10.000Z",
@@ -307,7 +307,7 @@
         {
           "timestamp": "2026-10-13T14:20:00.000Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initiated for 1 VVIP Cabana Table totaling \u20a6120,000."
+          "details": "Order initiated for 1 VVIP Cabana Table totaling ₦120,000."
         },
         {
           "timestamp": "2026-10-13T14:22:05.000Z",
@@ -342,7 +342,7 @@
         {
           "timestamp": "2026-10-14T09:40:10.000Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initiated for 1 Regular Party Pass totaling \u20a615,000."
+          "details": "Order initiated for 1 Regular Party Pass totaling ₦15,000."
         },
         {
           "timestamp": "2026-10-14T09:41:45.000Z",
@@ -376,12 +376,12 @@
         {
           "timestamp": "2026-10-17T12:09:06.898Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 2 Early Bird Party Pass ticket(s) totaling \u20a616,000 (Ref: EVT-PAY-1792238946897-7447)."
+          "details": "Order initialized for 2 Early Bird Party Pass ticket(s) totaling ₦16,000 (Ref: EVT-PAY-1792238946897-7447)."
         },
         {
           "timestamp": "2026-10-17T12:09:21.985Z",
           "action": "PAYSTACK_VERIFIED",
-          "details": "Payment verified via Paystack. Channel: card, Gateway: Successful approval (Paystack Test Verification). Total: \u20a616,000"
+          "details": "Payment verified via Paystack. Channel: card, Gateway: Successful approval (Paystack Test Verification). Total: ₦16,000"
         }
       ],
       "verifiedAt": "2026-10-17T12:09:21.985Z",
@@ -413,12 +413,12 @@
         {
           "timestamp": "2026-10-17T17:06:56.506Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling \u20a645,000 (Ref: EVT-TEST-1792256816504)."
+          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling ₦45,000 (Ref: EVT-TEST-1792256816504)."
         },
         {
           "timestamp": "2026-10-17T17:06:56.633Z",
           "action": "PAYSTACK_VERIFIED",
-          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: \u20a645,000"
+          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: ₦45,000"
         }
       ],
       "verifiedAt": "2026-10-17T17:06:56.633Z"
@@ -449,12 +449,12 @@
         {
           "timestamp": "2026-10-17T17:42:05.576Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling \u20a645,000 (Ref: EVT-TEST-1792258925574)."
+          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling ₦45,000 (Ref: EVT-TEST-1792258925574)."
         },
         {
           "timestamp": "2026-10-17T17:42:05.856Z",
           "action": "PAYSTACK_VERIFIED",
-          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: \u20a645,000"
+          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: ₦45,000"
         }
       ],
       "verifiedAt": "2026-10-17T17:42:05.856Z"
@@ -485,12 +485,12 @@
         {
           "timestamp": "2026-10-17T18:07:28.712Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling \u20a645,000 (Ref: EVT-TEST-1792260448710)."
+          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling ₦45,000 (Ref: EVT-TEST-1792260448710)."
         },
         {
           "timestamp": "2026-10-17T18:07:28.977Z",
           "action": "PAYSTACK_VERIFIED",
-          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: \u20a645,000"
+          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: ₦45,000"
         }
       ],
       "verifiedAt": "2026-10-17T18:07:28.977Z"
@@ -521,12 +521,12 @@
         {
           "timestamp": "2026-10-18T14:27:31.774Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling \u20a645,000 (Ref: EVT-TEST-1792333651768)."
+          "details": "Order initialized for 3 Regular Party Pass ticket(s) totaling ₦45,000 (Ref: EVT-TEST-1792333651768)."
         },
         {
           "timestamp": "2026-10-18T14:27:31.844Z",
           "action": "PAYSTACK_VERIFIED",
-          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: \u20a645,000"
+          "details": "Payment verified via Paystack. Channel: card, Gateway: Approved. Total: ₦45,000"
         }
       ],
       "verifiedAt": "2026-10-18T14:27:31.844Z"
@@ -555,7 +555,7 @@
         {
           "timestamp": "2026-10-21T09:41:07.088Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 1 Access ticket(s) totaling \u20a625,000 (Ref: HID-PAY-c65dc4d0-b7e2-4dee-846b-21b5416c035c)."
+          "details": "Order initialized for 1 Access ticket(s) totaling ₦25,000 (Ref: HID-PAY-c65dc4d0-b7e2-4dee-846b-21b5416c035c)."
         }
       ]
     },
@@ -583,7 +583,7 @@
         {
           "timestamp": "2026-10-21T12:10:15.081Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 1 With your PVC ticket(s) totaling \u20a615,000 (Ref: HID-PAY-58947878-5bb4-429c-b3f4-d08e471208bc)."
+          "details": "Order initialized for 1 With your PVC ticket(s) totaling ₦15,000 (Ref: HID-PAY-58947878-5bb4-429c-b3f4-d08e471208bc)."
         }
       ]
     },
@@ -611,7 +611,7 @@
         {
           "timestamp": "2026-10-21T12:10:22.212Z",
           "action": "ORDER_INITIALIZED",
-          "details": "Order initialized for 1 With your PVC ticket(s) totaling \u20a615,000 (Ref: HID-PAY-f31c2bbf-277b-46f5-ba9a-a14e07d7b16c)."
+          "details": "Order initialized for 1 With your PVC ticket(s) totaling ₦15,000 (Ref: HID-PAY-f31c2bbf-277b-46f5-ba9a-a14e07d7b16c)."
         }
       ]
     }
@@ -1019,92 +1019,764 @@
   ],
   "menuItems": [
     {
-      "id": "menu-1",
-      "name": "Hot Party Jollof Rice & Peppered Chicken",
-      "description": "Authentic firewood-smoked Nigerian party jollof served with crispy fried plantain (dodo) and spicy peppered chicken.",
-      "category": "Food",
-      "price": 4000,
+      "id": "food-appetizers-volcano-shrimps",
+      "name": "Volcano Shrimps",
+      "description": "",
+      "section": "Food",
+      "category": "Appetizers",
+      "price": 30000,
       "isAvailable": true,
-      "displayOrder": 1,
-      "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Party Special"
+      "displayOrder": 1
     },
     {
-      "id": "menu-2",
-      "name": "Charcoal Grilled Beef & Chicken Suya Platter",
-      "description": "Tender beef and chicken char-grilled with authentic northern yaji spice, served with sweet red onions and cabbage.",
-      "category": "Food",
-      "price": 4500,
+      "id": "food-appetizers-peppered-wings",
+      "name": "Peppered Wings",
+      "description": "",
+      "section": "Food",
+      "category": "Appetizers",
+      "price": 18000,
       "isAvailable": true,
-      "displayOrder": 2,
-      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Hot & Spicy"
+      "displayOrder": 2
     },
     {
-      "id": "menu-3",
-      "name": "Smoky Peppered Goat Meat (Asun)",
-      "description": "Traditional slow-roasted goat meat diced and tossed in fiery habanero peppers and onions.",
-      "category": "Food",
-      "price": 4000,
+      "id": "food-appetizers-spicy-turkey",
+      "name": "Spicy Turkey",
+      "description": "",
+      "section": "Food",
+      "category": "Appetizers",
+      "price": 25000,
       "isAvailable": true,
-      "displayOrder": 3,
-      "imageUrl": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Lagos Classic"
+      "displayOrder": 3
     },
     {
-      "id": "menu-4",
-      "name": "Lagos Small Chops Pack (Spring Rolls, Samosa, Puff-Puff)",
-      "description": "Golden fried puff-puff, crunchy beef samosas, crispy chicken spring rolls, and peppered gizzard.",
-      "category": "Refreshments",
-      "price": 2500,
+      "id": "food-appetizers-barbecue-wings",
+      "name": "Barbecue Wings",
+      "description": "",
+      "section": "Food",
+      "category": "Appetizers",
+      "price": 18000,
       "isAvailable": true,
-      "displayOrder": 4,
-      "imageUrl": "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Party Favorite"
+      "displayOrder": 4
     },
     {
-      "id": "menu-5",
-      "name": "Signature Chilled Zobo Royale",
-      "description": "Cold-brewed Nigerian hibiscus infusion with ginger, cloves, citrus zest, and mint.",
-      "category": "Drinks",
-      "price": 1800,
+      "id": "food-appetizers-butterfly-prawns",
+      "name": "Butterfly Prawns",
+      "description": "",
+      "section": "Food",
+      "category": "Appetizers",
+      "price": 55000,
       "isAvailable": true,
-      "displayOrder": 5,
-      "imageUrl": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Non-Alcoholic"
+      "displayOrder": 5
     },
     {
-      "id": "menu-6",
-      "name": "Classic Nigerian Chapman Cocktail / Punch",
-      "description": "The ultimate celebratory drink with Angostura bitters, Fanta, Sprite, cucumber, lime, and grenadine.",
-      "category": "Drinks",
-      "price": 2200,
+      "id": "food-platters-bushman-platter",
+      "name": "Bushman Platter",
+      "description": "",
+      "section": "Food",
+      "category": "Platters",
+      "price": 100000,
       "isAvailable": true,
-      "displayOrder": 6,
-      "imageUrl": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Popular Punch"
+      "displayOrder": 6
     },
     {
-      "id": "menu-7",
-      "name": "Premium Spirits & Energy Mixers",
-      "description": "Chilled premium vodka, tequila shots, Hennessy cocktails, or Red Bull mixes served by our professional mixologists.",
-      "category": "Drinks",
-      "price": 4500,
+      "id": "food-platters-breeze-platter",
+      "name": "Breeze Platter",
+      "description": "",
+      "section": "Food",
+      "category": "Platters",
+      "price": 120000,
       "isAvailable": true,
-      "displayOrder": 7,
-      "imageUrl": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Bar Special"
+      "displayOrder": 7
     },
     {
-      "id": "menu-8",
-      "name": "Glow Sticks, LED Glasses & Party Merch Kit",
-      "description": "High-intensity LED rave foam sticks, neon sunglasses, and commemorative party merch pack.",
-      "category": "Merchandise",
-      "price": 2000,
+      "id": "food-platters-seafood-platter",
+      "name": "Seafood Platter",
+      "description": "",
+      "section": "Food",
+      "category": "Platters",
+      "price": 150000,
       "isAvailable": true,
-      "displayOrder": 8,
-      "imageUrl": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=600&q=80",
-      "dietaryOrTag": "Party Merch"
+      "displayOrder": 8
+    },
+    {
+      "id": "food-soups-fish-pepper-soup",
+      "name": "Fish Pepper Soup",
+      "description": "",
+      "section": "Food",
+      "category": "Soups",
+      "price": 25000,
+      "isAvailable": true,
+      "displayOrder": 9
+    },
+    {
+      "id": "food-soups-chicken-pepper-soup",
+      "name": "Chicken Pepper Soup",
+      "description": "",
+      "section": "Food",
+      "category": "Soups",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 10
+    },
+    {
+      "id": "food-soups-goat-meat-pepper-soup",
+      "name": "Goat Meat Pepper Soup",
+      "description": "",
+      "section": "Food",
+      "category": "Soups",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 11
+    },
+    {
+      "id": "food-main-course-sides-fried-plantain",
+      "name": "Fried Plantain",
+      "description": "",
+      "section": "Food",
+      "category": "Main Course (Sides)",
+      "price": 8000,
+      "isAvailable": true,
+      "displayOrder": 12
+    },
+    {
+      "id": "food-main-course-sides-fried-yam",
+      "name": "Fried Yam",
+      "description": "",
+      "section": "Food",
+      "category": "Main Course (Sides)",
+      "price": 8000,
+      "isAvailable": true,
+      "displayOrder": 13
+    },
+    {
+      "id": "food-main-course-sides-fries-chips",
+      "name": "Fries / Chips",
+      "description": "",
+      "section": "Food",
+      "category": "Main Course (Sides)",
+      "price": 10000,
+      "isAvailable": true,
+      "displayOrder": 14
+    },
+    {
+      "id": "food-main-course-sides-sweet-potato-fries",
+      "name": "Sweet Potato Fries",
+      "description": "",
+      "section": "Food",
+      "category": "Main Course (Sides)",
+      "price": 10000,
+      "isAvailable": true,
+      "displayOrder": 15
+    },
+    {
+      "id": "food-proteins-snail",
+      "name": "Snail",
+      "description": "",
+      "section": "Food",
+      "category": "Proteins",
+      "price": 24000,
+      "isAvailable": true,
+      "displayOrder": 16
+    },
+    {
+      "id": "food-proteins-vegetable-snail",
+      "name": "Vegetable Snail",
+      "description": "",
+      "section": "Food",
+      "category": "Proteins",
+      "price": 27000,
+      "isAvailable": true,
+      "displayOrder": 17
+    },
+    {
+      "id": "food-proteins-croaker-fish",
+      "name": "Croaker Fish",
+      "description": "",
+      "section": "Food",
+      "category": "Proteins",
+      "price": 25000,
+      "isAvailable": true,
+      "displayOrder": 18
+    },
+    {
+      "id": "food-proteins-prawns",
+      "name": "Prawns",
+      "description": "",
+      "section": "Food",
+      "category": "Proteins",
+      "price": 85000,
+      "isAvailable": true,
+      "displayOrder": 19
+    },
+    {
+      "id": "food-grills-full-chicken",
+      "name": "Full Chicken",
+      "description": "",
+      "section": "Food",
+      "category": "Grills",
+      "price": 45000,
+      "isAvailable": true,
+      "displayOrder": 20
+    },
+    {
+      "id": "food-grills-catfish",
+      "name": "Catfish",
+      "description": "",
+      "section": "Food",
+      "category": "Grills",
+      "price": 35000,
+      "isAvailable": true,
+      "displayOrder": 21
+    },
+    {
+      "id": "food-grills-croaker",
+      "name": "Croaker",
+      "description": "",
+      "section": "Food",
+      "category": "Grills",
+      "price": 38000,
+      "isAvailable": true,
+      "displayOrder": 22
+    },
+    {
+      "id": "food-grills-tilapia",
+      "name": "Tilapia",
+      "description": "",
+      "section": "Food",
+      "category": "Grills",
+      "price": 30000,
+      "isAvailable": true,
+      "displayOrder": 23
+    },
+    {
+      "id": "drinks-cocktails-sex-on-the-beach",
+      "name": "Sex on the Beach",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 24
+    },
+    {
+      "id": "drinks-cocktails-white-lady",
+      "name": "White Lady",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 25
+    },
+    {
+      "id": "drinks-cocktails-old-fashioned",
+      "name": "Old Fashioned",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 26
+    },
+    {
+      "id": "drinks-cocktails-frozen-mint-lemonade",
+      "name": "Frozen Mint Lemonade",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 22000,
+      "isAvailable": true,
+      "displayOrder": 27
+    },
+    {
+      "id": "drinks-cocktails-strawberry-daiquiri",
+      "name": "Strawberry Daiquiri",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 22000,
+      "isAvailable": true,
+      "displayOrder": 28
+    },
+    {
+      "id": "drinks-cocktails-strawberry-mojito",
+      "name": "Strawberry Mojito",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 22000,
+      "isAvailable": true,
+      "displayOrder": 29
+    },
+    {
+      "id": "drinks-cocktails-sweet-hangover",
+      "name": "Sweet Hangover",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 30
+    },
+    {
+      "id": "drinks-cocktails-cosmopolitan",
+      "name": "Cosmopolitan",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 22000,
+      "isAvailable": true,
+      "displayOrder": 31
+    },
+    {
+      "id": "drinks-cocktails-long-island",
+      "name": "Long Island",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 22000,
+      "isAvailable": true,
+      "displayOrder": 32
+    },
+    {
+      "id": "drinks-cocktails-whiskey-sour",
+      "name": "Whiskey Sour",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 33
+    },
+    {
+      "id": "drinks-cocktails-adios-fucker-mf",
+      "name": "Adios Fucker (MF)",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 20000,
+      "isAvailable": true,
+      "displayOrder": 34
+    },
+    {
+      "id": "drinks-cocktails-anti-malaria-action",
+      "name": "Anti Malaria (Action)",
+      "description": "",
+      "section": "Drinks",
+      "category": "Cocktails",
+      "price": 22000,
+      "isAvailable": true,
+      "displayOrder": 35
+    },
+    {
+      "id": "drinks-mocktails-chapman",
+      "name": "Chapman",
+      "description": "",
+      "section": "Drinks",
+      "category": "Mocktails",
+      "price": 12000,
+      "isAvailable": true,
+      "displayOrder": 36
+    },
+    {
+      "id": "drinks-mocktails-virgin-honeymoon",
+      "name": "Virgin Honeymoon",
+      "description": "",
+      "section": "Drinks",
+      "category": "Mocktails",
+      "price": 12500,
+      "isAvailable": true,
+      "displayOrder": 37
+    },
+    {
+      "id": "drinks-mocktails-virgin-mojito",
+      "name": "Virgin Mojito",
+      "description": "",
+      "section": "Drinks",
+      "category": "Mocktails",
+      "price": 12500,
+      "isAvailable": true,
+      "displayOrder": 38
+    },
+    {
+      "id": "drinks-mocktails-frozen-virgin-daiquiri",
+      "name": "Frozen Virgin Daiquiri",
+      "description": "",
+      "section": "Drinks",
+      "category": "Mocktails",
+      "price": 18000,
+      "isAvailable": true,
+      "displayOrder": 39
+    },
+    {
+      "id": "drinks-mocktails-milkshake",
+      "name": "Milkshake",
+      "description": "",
+      "section": "Drinks",
+      "category": "Mocktails",
+      "price": 13000,
+      "isAvailable": true,
+      "displayOrder": 40
+    },
+    {
+      "id": "drinks-fresh-juice-fresh-juice",
+      "name": "Fresh Juice",
+      "description": "",
+      "section": "Drinks",
+      "category": "Fresh Juice",
+      "price": 13000,
+      "isAvailable": true,
+      "displayOrder": 41
+    },
+    {
+      "id": "drinks-fresh-juice-anti-malaria",
+      "name": "Anti Malaria",
+      "description": "",
+      "section": "Drinks",
+      "category": "Fresh Juice",
+      "price": 15000,
+      "isAvailable": true,
+      "displayOrder": 42
+    },
+    {
+      "id": "drinks-bottles-whiskey-monkey-shoulder",
+      "name": "Monkey Shoulder",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 120000,
+      "isAvailable": true,
+      "displayOrder": 43
+    },
+    {
+      "id": "drinks-bottles-whiskey-jameson-black-barrel",
+      "name": "Jameson Black Barrel",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 150000,
+      "isAvailable": true,
+      "displayOrder": 44
+    },
+    {
+      "id": "drinks-bottles-whiskey-jameson-regular",
+      "name": "Jameson Regular",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 120000,
+      "isAvailable": true,
+      "displayOrder": 45
+    },
+    {
+      "id": "drinks-bottles-whiskey-glenfiddich-12-years",
+      "name": "Glenfiddich 12 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 250000,
+      "isAvailable": true,
+      "displayOrder": 46
+    },
+    {
+      "id": "drinks-bottles-whiskey-glenfiddich-15-years",
+      "name": "Glenfiddich 15 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 350000,
+      "isAvailable": true,
+      "displayOrder": 47
+    },
+    {
+      "id": "drinks-bottles-whiskey-glenfiddich-18-years",
+      "name": "Glenfiddich 18 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 400000,
+      "isAvailable": true,
+      "displayOrder": 48
+    },
+    {
+      "id": "drinks-bottles-whiskey-glenfiddich-21-years",
+      "name": "Glenfiddich 21 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 850000,
+      "isAvailable": true,
+      "displayOrder": 49
+    },
+    {
+      "id": "drinks-bottles-whiskey-glenfiddich-23-years",
+      "name": "Glenfiddich 23 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 1500000,
+      "isAvailable": true,
+      "displayOrder": 50
+    },
+    {
+      "id": "drinks-bottles-whiskey-glenfiddich-26-years",
+      "name": "Glenfiddich 26 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 2500000,
+      "isAvailable": true,
+      "displayOrder": 51
+    },
+    {
+      "id": "drinks-bottles-whiskey-jack-daniels",
+      "name": "Jack Daniels",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 100000,
+      "isAvailable": true,
+      "displayOrder": 52
+    },
+    {
+      "id": "drinks-bottles-whiskey-singleton-12-years",
+      "name": "Singleton 12 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 250000,
+      "isAvailable": true,
+      "displayOrder": 53
+    },
+    {
+      "id": "drinks-bottles-whiskey-singleton-15-years",
+      "name": "Singleton 15 Years",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Whiskey",
+      "price": 350000,
+      "isAvailable": true,
+      "displayOrder": 54
+    },
+    {
+      "id": "drinks-bottles-cognac-hennessy-xo",
+      "name": "Hennessy XO",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Cognac",
+      "price": 750000,
+      "isAvailable": true,
+      "displayOrder": 55
+    },
+    {
+      "id": "drinks-bottles-cognac-hennessy-vsop",
+      "name": "Hennessy VSOP",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Cognac",
+      "price": 350000,
+      "isAvailable": true,
+      "displayOrder": 56
+    },
+    {
+      "id": "drinks-bottles-cognac-hennessy-vs",
+      "name": "Hennessy VS",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Cognac",
+      "price": 260000,
+      "isAvailable": true,
+      "displayOrder": 57
+    },
+    {
+      "id": "drinks-bottles-cognac-martell-vs",
+      "name": "Martell VS",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Cognac",
+      "price": 250000,
+      "isAvailable": true,
+      "displayOrder": 58
+    },
+    {
+      "id": "drinks-bottles-cognac-martell-blue-swift",
+      "name": "Martell Blue Swift",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Cognac",
+      "price": 350000,
+      "isAvailable": true,
+      "displayOrder": 59
+    },
+    {
+      "id": "drinks-bottles-vodka-tequila-casamigos-blanco",
+      "name": "Casamigos Blanco",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Vodka / Tequila",
+      "price": 467500,
+      "isAvailable": true,
+      "displayOrder": 60
+    },
+    {
+      "id": "drinks-bottles-vodka-tequila-casamigos-reposado",
+      "name": "Casamigos Reposado",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Vodka / Tequila",
+      "price": 450000,
+      "isAvailable": true,
+      "displayOrder": 61
+    },
+    {
+      "id": "drinks-bottles-vodka-tequila-clase-azul",
+      "name": "Clase Azul",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Vodka / Tequila",
+      "price": 750000,
+      "isAvailable": true,
+      "displayOrder": 62
+    },
+    {
+      "id": "drinks-bottles-vodka-tequila-ciroc",
+      "name": "Ciroc",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Vodka / Tequila",
+      "price": 200000,
+      "isAvailable": true,
+      "displayOrder": 63
+    },
+    {
+      "id": "drinks-bottles-vodka-tequila-absolut",
+      "name": "Absolut",
+      "description": "",
+      "section": "Drinks",
+      "category": "Bottles - Vodka / Tequila",
+      "price": 100000,
+      "isAvailable": true,
+      "displayOrder": 64
+    },
+    {
+      "id": "drinks-red-wine-escudo-rojo",
+      "name": "Escudo Rojo",
+      "description": "",
+      "section": "Drinks",
+      "category": "Red Wine",
+      "price": 92000,
+      "isAvailable": true,
+      "displayOrder": 65
+    },
+    {
+      "id": "drinks-red-wine-carlo-rossi",
+      "name": "Carlo Rossi",
+      "description": "",
+      "section": "Drinks",
+      "category": "Red Wine",
+      "price": 80000,
+      "isAvailable": true,
+      "displayOrder": 66
+    },
+    {
+      "id": "drinks-red-wine-four-cousins",
+      "name": "Four Cousins",
+      "description": "",
+      "section": "Drinks",
+      "category": "Red Wine",
+      "price": 60000,
+      "isAvailable": true,
+      "displayOrder": 67
+    },
+    {
+      "id": "drinks-red-wine-nederburg",
+      "name": "Nederburg",
+      "description": "",
+      "section": "Drinks",
+      "category": "Red Wine",
+      "price": 80000,
+      "isAvailable": true,
+      "displayOrder": 68
+    },
+    {
+      "id": "drinks-white-wine-carlo-rossi-sweet",
+      "name": "Carlo Rossi Sweet",
+      "description": "",
+      "section": "Drinks",
+      "category": "White Wine",
+      "price": 80000,
+      "isAvailable": true,
+      "displayOrder": 69
+    },
+    {
+      "id": "drinks-white-wine-nederburg",
+      "name": "Nederburg",
+      "description": "",
+      "section": "Drinks",
+      "category": "White Wine",
+      "price": 92000,
+      "isAvailable": true,
+      "displayOrder": 70
+    },
+    {
+      "id": "drinks-arabian-tea-classic-medium",
+      "name": "Classic Medium",
+      "description": "",
+      "section": "Drinks",
+      "category": "Arabian Tea",
+      "price": 18000,
+      "isAvailable": true,
+      "displayOrder": 71
+    },
+    {
+      "id": "drinks-arabian-tea-classic-large",
+      "name": "Classic Large",
+      "description": "",
+      "section": "Drinks",
+      "category": "Arabian Tea",
+      "price": 23000,
+      "isAvailable": true,
+      "displayOrder": 72
+    },
+    {
+      "id": "drinks-arabian-tea-special-medium",
+      "name": "Special Medium",
+      "description": "",
+      "section": "Drinks",
+      "category": "Arabian Tea",
+      "price": 23000,
+      "isAvailable": true,
+      "displayOrder": 73
+    },
+    {
+      "id": "drinks-arabian-tea-special-large",
+      "name": "Special Large",
+      "description": "",
+      "section": "Drinks",
+      "category": "Arabian Tea",
+      "price": 26000,
+      "isAvailable": true,
+      "displayOrder": 74
+    },
+    {
+      "id": "drinks-water-soft-drinks-water",
+      "name": "Water",
+      "description": "",
+      "section": "Drinks",
+      "category": "Water & Soft Drinks",
+      "price": 3000,
+      "isAvailable": true,
+      "displayOrder": 75
+    },
+    {
+      "id": "drinks-water-soft-drinks-all-soft-drinks",
+      "name": "All Soft Drinks",
+      "description": "",
+      "section": "Drinks",
+      "category": "Water & Soft Drinks",
+      "price": 5000,
+      "isAvailable": true,
+      "displayOrder": 76
     }
   ],
   "payments": [

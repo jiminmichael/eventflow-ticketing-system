@@ -52,8 +52,14 @@ interface HeroProps {
   onViewMenuClick: () => void;
   onOpenExportModal?: () => void;
   isAdminLoggedIn?: boolean;
+  paymentsEnabled?: boolean;
 }
-export const Hero: React.FC<HeroProps> = ({ event, onGetTicketsClick }) => {
+export const Hero: React.FC<HeroProps> = ({
+  event,
+  onGetTicketsClick,
+  onViewMenuClick,
+  paymentsEnabled = false,
+}) => {
   const calendarUrl = googleCalendarUrl(event);
 
   return (
@@ -93,8 +99,13 @@ export const Hero: React.FC<HeroProps> = ({ event, onGetTicketsClick }) => {
         </span>
       </div>
       <div className="hero-actions">
-        <button className="btn-primary" onClick={onGetTicketsClick}>
-          Discover your hideout <ArrowUpRight size={18} />
+        {/* TEMPORARILY DISABLED: Ticket CTA switched to Food & Drinks menu while payments are disabled */}
+        <button
+          className="btn-primary"
+          onClick={paymentsEnabled ? onGetTicketsClick : onViewMenuClick}
+        >
+          {paymentsEnabled ? "Discover your hideout" : "Explore the menu"}{" "}
+          <ArrowUpRight size={18} />
         </button>
         <a href="#schedule" className="text-link">
           Explore the experience <ArrowDown size={16} />

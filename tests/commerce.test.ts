@@ -115,7 +115,7 @@ const booking = (id = "hideout-couple", quantity = 1) => {
   };
 };
 try {
-  assert.equal((await (await request("/menu")).json()).items.length, 8);
+  assert.equal((await (await request("/menu")).json()).items.length, fallbackMenuItems.length);
   for (const token of [
     "admin-session-active",
     "Admin@2026!",

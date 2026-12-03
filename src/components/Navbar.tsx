@@ -6,6 +6,7 @@ interface NavbarProps {
   onNavigateSection: (id: string) => void;
   onOpenLookup?: () => void;
   onOpenExportGuestlist: () => void;
+  paymentsEnabled?: boolean;
 }
 export const Navbar: React.FC<NavbarProps> = ({
   onOpenAdmin,
@@ -13,6 +14,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onNavigateSection,
   onOpenLookup,
   onOpenExportGuestlist,
+  paymentsEnabled = false,
 }) => {
   const [open, setOpen] = useState(false);
   const navigate = (id: string) => {
@@ -31,22 +33,29 @@ export const Navbar: React.FC<NavbarProps> = ({
       >
         <button onClick={() => navigate("hero")}>The Hideout</button>
         <button onClick={() => navigate("schedule")}>The experience</button>
-        <button onClick={() => navigate("tickets")}>Passes & tables</button>
+        {/* TEMPORARILY DISABLED: Ticketing & pass lookup links hidden while operating as digital menu */}
+        {paymentsEnabled && (
+          <button onClick={() => navigate("tickets")}>Passes & tables</button>
+        )}
         <button onClick={() => navigate("menu")}>Food & drinks</button>
         <button onClick={() => navigate("faqs")}>Good to know</button>
-        <button onClick={onOpenLookup}>Find my pass</button>
+        {paymentsEnabled && (
+          <button onClick={onOpenLookup}>Find my pass</button>
+        )}
         {isAdminLoggedIn && (
           <>
             <button onClick={onOpenAdmin}>Organizer</button>
-            <button onClick={onOpenExportGuestlist}>Export guests</button>
+            {paymentsEnabled && (
+              <button onClick={onOpenExportGuestlist}>Export guests</button>
+            )}
           </>
         )}
       </nav>
       <button
         className="btn-primary nav-cta"
-        onClick={() => navigate("tickets")}
+        onClick={() => navigate(paymentsEnabled ? "tickets" : "menu")}
       >
-        Book your spot <ArrowUpRight size={16} />
+        {paymentsEnabled ? "Book your spot" : "View menu"} <ArrowUpRight size={16} />
       </button>
       <button
         className="mobile-toggle"

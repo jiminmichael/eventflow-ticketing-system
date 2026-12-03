@@ -210,7 +210,7 @@ async function runTests() {
   // Test 4: View-Only Event Menu Isolation
   console.log("\nTest 4: View-Only Menu Isolation");
   const menu = db.getMenuItems();
-  assert.strictEqual(menu.length, 8, "Display-only menu restored");
+  assert.strictEqual(menu.length, fallbackMenuItems.length, "Display-only menu restored");
   for (const item of menu) {
     assert(typeof item.price === "number", "Menu price is numeric");
     assert(typeof item.isAvailable === "boolean", "Availability is boolean");

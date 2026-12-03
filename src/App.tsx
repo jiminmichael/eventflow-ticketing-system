@@ -22,6 +22,14 @@ interface AttendeeWithQr extends Attendee {
   qrSvg?: string;
 }
 
+/**
+ * TEMPORARILY DISABLED: Payment, ticketing, and ordering functionality are disabled
+ * while the website operates strictly as a digital Food & Drinks menu.
+ * Set ENABLE_TICKETING_AND_PAYMENTS = true to restore ticket tiers, registration,
+ * Paystack checkout, pass lookup, and ticket download routes.
+ */
+const ENABLE_TICKETING_AND_PAYMENTS = false;
+
 async function readApiJson(response: Response) {
   const body = await response.text();
   try {
@@ -81,7 +89,9 @@ function MainApp() {
   });
 
   // Paystack redirects back with a reference; only the server can confirm payment.
+  // TEMPORARILY DISABLED while ENABLE_TICKETING_AND_PAYMENTS is false.
   useEffect(() => {
+    if (!ENABLE_TICKETING_AND_PAYMENTS) return;
     const reference = new URLSearchParams(window.location.search).get('reference');
     if (!reference || window.location.pathname !== '/order-confirmation') return;
     fetch(`/api/orders/${encodeURIComponent(reference)}`).then(async response => {
@@ -122,7 +132,11 @@ function MainApp() {
       }
       if (menuRes && menuRes.ok) {
         const m = await menuRes.json();
-        if (m && Array.isArray(m.items)) {
+        if (
+          m &&
+          Array.isArray(m.items) &&
+          m.items.some((item: MenuItem) => item.section === 'Food' || item.section === 'Drinks')
+        ) {
           setMenuItems(m.items);
         }
       }
@@ -150,6 +164,7 @@ function MainApp() {
   };
 
   // 1. Initialize Order with Server-Side Price Calculation & Reserve Inventory
+  // TEMPORARILY DISABLED while ENABLE_TICKETING_AND_PAYMENTS is false.
   const handleInitializePayment = async (orderData: {
     ticketTierId: string;
     quantity: number;
@@ -171,6 +186,7 @@ function MainApp() {
     }>;
     referralSurvey?: ReferralSurvey;
   }) => {
+    if (!ENABLE_TICKETING_AND_PAYMENTS) return;
     setIsInitializingPayment(true);
     setRegistrationError(null);
 
@@ -207,7 +223,9 @@ function MainApp() {
   };
 
   // 2. Complete Server-Side Payment Verification (Never trust browser alone)
+  // TEMPORARILY DISABLED while ENABLE_TICKETING_AND_PAYMENTS is false.
   const handleConfirmVerification = async (action: 'success' | 'failed', returnedReference?: string) => {
+    if (!ENABLE_TICKETING_AND_PAYMENTS) return;
     const reference = returnedReference || checkoutData?.paymentReference;
     if (!reference) return;
     setIsVerifyingPayment(true);
@@ -308,6 +326,7 @@ function MainApp() {
         onNavigateSection={handleNavigateSection}
         onOpenLookup={() => setLookupOpen(true)}
         onOpenExportGuestlist={() => setExportModalOpen(true)}
+        paymentsEnabled={ENABLE_TICKETING_AND_PAYMENTS}
       />
 
       {/* Main Content Layout */}
@@ -319,27 +338,32 @@ function MainApp() {
           onViewMenuClick={() => handleNavigateSection('menu')}
           onOpenExportModal={() => setExportModalOpen(true)}
           isAdminLoggedIn={Boolean(adminToken)}
+          paymentsEnabled={ENABLE_TICKETING_AND_PAYMENTS}
         />
 
-        {/* Live Party Payment Collation & Instant Excel Export Bar (Admin-Restricted) */}
-        <PartyCollationBanner
-          onOpenExportModal={() => setExportModalOpen(true)}
-          onOpenAdmin={() => setAdminOpen(true)}
-          adminToken={adminToken}
-        />
+        {/* TEMPORARILY DISABLED: Live Party Payment Collation & Instant Excel Export Bar */}
+        {ENABLE_TICKETING_AND_PAYMENTS && (
+          <PartyCollationBanner
+            onOpenExportModal={() => setExportModalOpen(true)}
+            onOpenAdmin={() => setAdminOpen(true)}
+            adminToken={adminToken}
+          />
+        )}
 
         {/* Step 2: Event DJ lineup and details */}
         <EventSchedule schedule={event.schedule} />
 
-        {/* Step 3: Available ticket tiers */}
-        <TicketTiers
-          tiers={tiers}
-          selectedTierId={selectedTier?.id || ''}
-          onSelectTier={handleSelectTier}
-        />
+        {/* TEMPORARILY DISABLED: Available ticket tiers & ordering */}
+        {ENABLE_TICKETING_AND_PAYMENTS && (
+          <TicketTiers
+            tiers={tiers}
+            selectedTierId={selectedTier?.id || ''}
+            onSelectTier={handleSelectTier}
+          />
+        )}
 
-        {/* Step 4: Attendee registration form */}
-        {tiers.some(t => t.isActive) && <RegistrationForm
+        {/* TEMPORARILY DISABLED: Attendee registration & Paystack checkout form */}
+        {ENABLE_TICKETING_AND_PAYMENTS && tiers.some(t => t.isActive) && <RegistrationForm
           tiers={tiers}
           selectedTier={selectedTier}
           onSelectTier={setSelectedTier}
@@ -348,8 +372,8 @@ function MainApp() {
           errorMessage={registrationError}
         />}
 
-        {/* Step 6: Food/Menu section — temporarily hidden by organizer request */}
-        {/* {menuItems.length > 0 && <EventMenuSection menuItems={menuItems} />} */}
+        {/* Step 6: Digital Food & Drinks Menu (View-Only) */}
+        {menuItems.length > 0 && <EventMenuSection menuItems={menuItems} />}
 
         {/* Step 7: Contact information, FAQs, and footer */}
         <FaqAndContact
@@ -359,8 +383,8 @@ function MainApp() {
         />
       </main>
 
-      {/* Step 5: Paystack payment checkout modal */}
-      {checkoutData && (
+      {/* TEMPORARILY DISABLED: Paystack payment checkout modal */}
+      {ENABLE_TICKETING_AND_PAYMENTS && checkoutData && (
         <PaystackCheckoutModal
           isOpen={checkoutModalOpen}
           onClose={() => setCheckoutModalOpen(false)}
@@ -376,26 +400,30 @@ function MainApp() {
         />
       )}
 
-      {/* Confirmation & Printable Attendee Pass Modal */}
-      <ConfirmationModal
-        isOpen={confirmationOpen}
-        onClose={() => setConfirmationOpen(false)}
-        order={confirmedOrder}
-        attendees={confirmedAttendees}
-        eventName={event.title}
-        eventDate={event.date}
-        venueName={event.venue}
-      />
+      {/* TEMPORARILY DISABLED: Confirmation & Printable Attendee Pass Modal */}
+      {ENABLE_TICKETING_AND_PAYMENTS && (
+        <ConfirmationModal
+          isOpen={confirmationOpen}
+          onClose={() => setConfirmationOpen(false)}
+          order={confirmedOrder}
+          attendees={confirmedAttendees}
+          eventName={event.title}
+          eventDate={event.date}
+          venueName={event.venue}
+        />
+      )}
 
-      {/* Ticket Lookup Modal */}
-      <TicketLookupModal
-        isOpen={lookupOpen}
-        onClose={() => setLookupOpen(false)}
-        onTicketFound={handleTicketFound}
-      />
+      {/* TEMPORARILY DISABLED: Ticket Lookup Modal */}
+      {ENABLE_TICKETING_AND_PAYMENTS && (
+        <TicketLookupModal
+          isOpen={lookupOpen}
+          onClose={() => setLookupOpen(false)}
+          onTicketFound={handleTicketFound}
+        />
+      )}
 
-      {/* Dedicated Paid Guestlist Export Modal (Restricted to Authenticated Admins) */}
-      {exportModalOpen && (
+      {/* TEMPORARILY DISABLED: Dedicated Paid Guestlist Export Modal */}
+      {ENABLE_TICKETING_AND_PAYMENTS && exportModalOpen && (
         <ExportGuestlistModal
           isOpen={exportModalOpen}
           onClose={() => setExportModalOpen(false)}
@@ -421,7 +449,8 @@ function MainApp() {
 }
 
 export default function App() {
-  if (window.location.pathname.startsWith('/tickets/')) {
+  // TEMPORARILY DISABLED: Ticket download route gated while payments are disabled.
+  if (ENABLE_TICKETING_AND_PAYMENTS && window.location.pathname.startsWith('/tickets/')) {
     let reference = '';
     try { reference = decodeURIComponent(window.location.pathname.slice('/tickets/'.length)); } catch {}
     return <TicketDownloads reference={reference} />;

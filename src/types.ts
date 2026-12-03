@@ -118,7 +118,8 @@ export interface MenuItem {
   id: string;
   name: string;
   description: string;
-  category: string; // 'Food' | 'Drinks' | 'Refreshments' | 'Merchandise' | 'VIP Lounge'
+  section?: 'Food' | 'Drinks';
+  category: string;
   price: number; // Informational display price in NGN
   isAvailable: boolean;
   displayOrder: number;
